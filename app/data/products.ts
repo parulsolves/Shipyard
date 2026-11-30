@@ -8,6 +8,7 @@ export interface Product {
   accent: string;
   description: string;
   specs: string[];
+  image : string;
 }
 
 export const products: Product[] = [
@@ -21,6 +22,7 @@ export const products: Product[] = [
     accent: "#6c8cff",
     description: "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
+    image: "/products/wave-runner.jpg",
   },
   {
     id: "pulse-buds",
@@ -32,6 +34,7 @@ export const products: Product[] = [
     accent: "#a06cff",
     description: "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
+    image: "/products/pulse-buds.jpg",
   },
   {
     id: "tempo-watch",
@@ -43,6 +46,7 @@ export const products: Product[] = [
     accent: "#ff7a59",
     description: "Tracks heart rate, sleep, and workouts with a week-long battery.",
     specs: ["Heart-rate sensor", "GPS", "7-day battery", "Water resistant"],
+    image: "/products/tempo-watch.webp",
   },
   {
     id: "spark-lamp",
@@ -54,6 +58,7 @@ export const products: Product[] = [
     accent: "#f2b630",
     description: "A rechargeable desk lamp with three brightness levels.",
     specs: ["3 brightness modes", "USB-C charging", "10h battery", "Foldable"],
+    image: "/products/spark-lamp.jpg",
   },
   {
     id: "trail-blazer",
@@ -65,6 +70,7 @@ export const products: Product[] = [
     accent: "#3fb68b",
     description: "A rugged trail shoe with a deep-lug outsole and a water-resistant upper.",
     specs: ["Deep-lug outsole", "Water resistant", "340g per shoe", "Rock plate"],
+   image: "/products/trail-blazer.jpg",
   },
   {
     id: "bass-boom",
@@ -76,6 +82,7 @@ export const products: Product[] = [
     accent: "#e05a8a",
     description: "A portable Bluetooth speaker with punchy sound and 12 hours of playtime.",
     specs: ["Bluetooth 5.3", "12h playtime", "IP67 waterproof", "Built-in mic"],
+    image: "/products/bass-boom.jpg",
   },
 ];
 
