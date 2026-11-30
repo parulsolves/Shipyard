@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; background: #0f1117; color: #e8eaf0; }
+body { font-family: inherit; background: #0f1117; color: #e8eaf0; }
 a { color: inherit; text-decoration: none; }
 .container { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem; }
 
@@ -18,28 +18,13 @@ a { color: inherit; text-decoration: none; }
   gap: 1.1rem;
 }
 
-.card { display: block; background: #181b25; border-radius: 14px; overflow: hidden; transition: transform 0.15s; }
-.card:hover { transform: translateY(-4px); }
-.card-art { height: 140px; display: grid; place-items: center; }
-.card-emoji { font-size: 3.5rem; }
-.card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
-.card-category { font-size: 0.75rem; color: #9aa0b4; text-transform: uppercase; letter-spacing: 0.05em; }
-.card-name { font-size: 1.1rem; }
-.card-tagline { font-size: 0.9rem; color: #9aa0b4; }
-.card-price { font-weight: 700; margin-top: 0.3rem; }
+.card-art { background: #222635; }
+.card-img { width: 100%; height: auto; display: block; }
+.detail-img { width: 100%; height: auto; border-radius: 16px; display: block; }
 
-.back-link { display: inline-block; margin-bottom: 1.25rem; color: #8fa8ff; }
-.detail { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-.detail-art { border-radius: 16px; min-height: 320px; display: grid; place-items: center; }
-.detail-emoji { font-size: 7rem; }
-.detail-body { display: flex; flex-direction: column; gap: 0.7rem; }
-.detail-name { font-size: 2rem; }
-.detail-tagline { color: #9aa0b4; }
-.detail-price { font-size: 1.6rem; font-weight: 700; }
-.detail-specs-title { margin-top: 0.8rem; font-size: 1.1rem; }
-.detail-specs { padding-left: 1.2rem; color: #c3c8d8; }
-.notfound { text-align: center; padding: 4rem 0; }
-.notfound-title { font-size: 2rem; margin-bottom: 0.5rem; }
-.notfound-sub { color: #9aa0b4; margin-bottom: 1rem; }
 
-@media (max-width: 700px) { .detail { grid-template-columns: 1fr; } }
+.reviews { margin-top: 2.5rem; max-width: 700px; }
+.reviews h2 { margin-bottom: 0.8rem; }
+.reviews ul { list-style: none; display: grid; gap: 0.8rem; }
+.reviews li { background: #181b25; padding: 0.9rem 1rem; border-radius: 10px; }
+.reviews button { margin-top: 1rem; padding: 0.5rem 1rem; border-radius: 8px; border: 0; background: #6c8cff; color: #fff; cursor: pointer; }
