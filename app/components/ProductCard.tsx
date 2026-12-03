@@ -15,6 +15,7 @@ export default function ProductCard({ product }: { product: Product }) {
           sizes="(max-width: 560px) 100vw, 230px"
         />
       </div>
+      src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${product.image}`}
       <div className="card-body">
         <span className="card-category">{product.category}</span>
         <h2 className="card-name">{product.name}</h2>
