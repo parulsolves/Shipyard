@@ -43,3 +43,7 @@ a { color: inherit; text-decoration: none; }
 .reviews ul { list-style: none; display: grid; gap: 0.8rem; }
 .reviews li { background: #181b25; padding: 0.9rem 1rem; border-radius: 10px; }
 .reviews button { margin-top: 1rem; padding: 0.5rem 1rem; border-radius: 8px; border: 0; background: #6c8cff; color: #fff; cursor: pointer; }
+
+
+.status { text-align: center; padding: 4rem 1rem; color: #9aa0b4; }
+.status button { margin-top: 1rem; padding: 0.5rem 1rem; border-radius: 8px; border: 0; background: #6c8cff; color: #fff; cursor: pointer; }
